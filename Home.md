@@ -1,6 +1,6 @@
 # Road-map for 2025
 
-## Q1 [https://github.com/sirserenity/compose-postgres/wiki/Q1]
+## [Q1](https://github.com/sirserenity/compose-postgres/wiki/Q1)
 - sAxess + sWallet Launch 
 - E-commerce activation - sAxess sales 
 - Setting up worldwide Distribution network 
@@ -8,7 +8,7 @@
 - Launch of Amsterdam POP
 - Product Audit + ISO and other certifications 
 
-## Q2
+## [Q2](https://github.com/sirserenity/compose-postgres/wiki/Q2)
 - sBox-Pro Launch ( Enterprise version )
 - Decentralised Data Survivability Protocol (  DeDaSP ) launch  - [Serenity's patent pending technology]
 - sAxess- Pro  Launch ( Enterprise version )
@@ -19,7 +19,7 @@
 - sBox mobile version
 - NEW LISTINGS 
 
-## Q3
+## [Q3](https://github.com/sirserenity/compose-postgres/wiki/Q3)
 - EQUITY INVESTMENT 
 - Setting up Node array system +. Node management protocol (sNode)
 - Kicking off sData - Serenity's Datacentre project 
@@ -28,7 +28,7 @@
 - New Patent applications
 - Launch of Governance Token under RWA 
 
-## Q4
+## [Q4](https://github.com/sirserenity/compose-postgres/wiki/Q4)
 - AI agent services 
 - AI with Governance 
 - Introduction of Quantum Resilient models 
