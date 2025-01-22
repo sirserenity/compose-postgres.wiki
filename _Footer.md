@@ -1,1 +1,1 @@
-&copy; Serenity 2025
+&copy; Serenity 2025 [private & confidential]
