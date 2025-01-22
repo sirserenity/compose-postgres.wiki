@@ -1,1 +1,1 @@
-&copy; Serenity
+&copy; Serenity 2025
