@@ -1,4 +1,4 @@
-![](tps://github.com/sirserenity/compose-postgres/blob/master/assets/Serenity Brandmark Green Mono.png)
+
 # Road-map for 2025 
 
 ## [Q1](https://github.com/sirserenity/compose-postgres/wiki/Q1)
